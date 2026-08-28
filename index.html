@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="林予安的個人電子名片與創意作品集">
+  <title>劉亞睿 / RENA LIU — Digital Business Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .brand-name { font-size: 21px; }
+    .hero { grid-template-columns: 1.1fr .9fr; min-height: calc(100vh - 150px); margin-top: 105px; padding-top: 70px; padding-bottom: 70px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); overflow: hidden; }
+    .hero-footer { left: 5%; right: 5%; bottom: 24px; }
+    .portrait-frame { width: min(520px, 94%); aspect-ratio: 4 / 3; transform: rotate(2deg); }
+    @media (max-width: 700px) {
+      .hero { display: flex; flex-direction: column; align-items: stretch; min-height: auto; margin-top: 90px; padding-top: 45px; padding-bottom: 25px; }
+      .hero-visual { height: 390px; }
+      .portrait-frame { width: 86%; aspect-ratio: 4 / 3; }
+      .hero-footer { left: 7vw; right: 7vw; bottom: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="RENA LIU home">
+      <span class="brand-mark">RL</span><span class="brand-name">Rena Liu<span class="accent">.</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about" data-i18n="navAbout">關於我</a>
+      <a href="#work" data-i18n="navWork">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="header-tools">
+      <button class="tool-button" id="languageToggle" type="button" aria-label="Switch language"><span>中</span><span class="slash">/</span><span>EN</span></button>
+      <button class="tool-button theme-button" id="themeToggle" type="button" aria-label="Switch color theme"><span class="theme-icon">☼</span><span class="theme-label" data-i18n="themeDark">深色</span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow reveal-item"><span class="status-dot"></span><span data-i18n="available">AVAILABLE FOR NEW IDEAS</span></p>
+        <h1 class="hero-title reveal-item"><span data-i18n="heroLine1">把複雜的事，</span><br><em data-i18n="heroLine2">變得有感。</em></h1>
+        <p class="hero-intro reveal-item" data-i18n="heroIntro">我是林予安，一名跨越設計、科技與影像的數位創作者。相信每個像素，都能讓世界更靠近一點。</p>
+        <a class="arrow-link reveal-item" href="#contact"><span data-i18n="startConversation">開始聊聊</span><span class="arrow">↗</span></a>
+      </div>
+      <div class="hero-visual reveal-item" aria-label="abstract portrait of Rena Liu">
+        <div class="orbital orbital-one"></div><div class="orbital orbital-two"></div>
+        <div class="portrait-frame"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=85" alt="Creative studio desk with warm light"></div>
+        <div class="visual-caption"><span>TAIPEI / 25°02'N</span><span>2026 — NOW</span></div>
+        <div class="floating-note note-one">/01<br><strong>MAKE<br>IT HUMAN</strong></div>
+        <div class="floating-note note-two">✦<br>SCROLL<br>TO EXPLORE</div>
+      </div>
+      <div class="hero-footer"><span>SCROLL TO DISCOVER</span><span class="scroll-line"></span><span class="mono">01 — 04</span></div>
+    </section>
+
+    <section class="intro-band section-shell" id="about">
+      <p class="section-index">01 / ABOUT</p>
+      <div class="intro-grid">
+        <h2 data-i18n="aboutTitle">在理性與<br><span>想像之間</span>工作。</h2>
+        <div class="intro-body"><p data-i18n="aboutBody">我的專長是把模糊的需求，整理成清楚、好用，還有一點令人驚喜的體驗。從品牌策略到互動原型，我喜歡在不同領域之間搭橋。</p><p class="muted" data-i18n="aboutBodyTwo">目前以台北為基地，和世界各地的團隊一起創造下一個值得被記住的數位片段。</p></div>
+      </div>
+      <div class="stats-row"><div><strong>08</strong><span data-i18n="statYears">年創作經驗</span></div><div><strong>42</strong><span data-i18n="statProjects">個完成專案</span></div><div><strong>11</strong><span data-i18n="statAwards">項設計獎項</span></div><div><strong>∞</strong><span data-i18n="statCuriosity">好奇心</span></div></div>
+    </section>
+
+    <section class="timeline-section section-shell" id="work">
+      <div class="section-heading"><p class="section-index">02 / HIGHLIGHTS</p><h2 data-i18n="highlightsTitle">一路走來的<br><em>一些足跡。</em></h2></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-year">2025</span><div class="timeline-marker"></div><div><h3 data-i18n="eventOneTitle">城市資料實驗室</h3><p data-i18n="eventOneBody">與地方創生團隊共創互動地圖，讓 12,000 筆城市資料重新被看見。</p><span class="tag">PRODUCT / DATA</span></div></article>
+        <article class="timeline-item"><span class="timeline-year">2024</span><div class="timeline-marker"></div><div><h3 data-i18n="eventTwoTitle">Awwwards Honorable Mention</h3><p data-i18n="eventTwoBody">以「光的記憶」互動敘事網站，獲得國際數位設計獎肯定。</p><span class="tag">DIGITAL / AWARD</span></div></article>
+        <article class="timeline-item"><span class="timeline-year">2022</span><div class="timeline-marker"></div><div><h3 data-i18n="eventThreeTitle">成立 Studio 17</h3><p data-i18n="eventThreeBody">開始和一群相信好設計能改變日常的人，一起做事。</p><span class="tag">STUDIO / FOUNDING</span></div></article>
+      </div>
+    </section>
+
+    <section class="marquee-band" aria-hidden="true"><div class="marquee-track">DESIGN WITH PURPOSE <span>✦</span> STAY CURIOUS <span>✦</span> MAKE IT HUMAN <span>✦</span> DESIGN WITH PURPOSE <span>✦</span></div></section>
+
+    <section class="contact-section section-shell" id="contact">
+      <p class="section-index">03 / CONTACT</p><div class="contact-grid"><div><h2 data-i18n="contactTitle">有個想法？<br><em>我想聽聽。</em></h2><a class="email-link" href="mailto:hello@rena.studio">hello@rena.studio <span>↗</span></a></div><div class="contact-side"><p data-i18n="contactBody">不論是一個剛萌芽的念頭，或是一項需要重新思考的挑戰，歡迎寫信給我。</p><div class="social-links"><a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram <span>↗</span></a><a href="https://github.com" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div></div></div>
+    </section>
+  </main>
+  <footer class="site-footer section-shell"><span>© 2026 RENA LIU</span><span>MADE WITH CURIOSITY IN TAIPEI</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
